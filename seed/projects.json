@@ -48,13 +48,13 @@
     "delete": true
   },
   {
-    "title": "Chrome Extensions Suite - 6 extensiones local-first",
-    "description": "<strong>Ecosistema de 6 extensiones de Chrome</strong> (Manifest V3) con datos 100% locales y licencia Pro de pago único. <br><br> <i class=\"fas fa-th-large text-warning me-1\"></i> <strong>Productos:</strong> SideCRM (mini-CRM en panel lateral), StepSnap (guías paso a paso con capturas), TabulaSnap (tablas web a CSV / Excel / JSON), FormPilot (autorrelleno y QA de formularios), PagePulse (monitor de precios y cambios) y Mayúsculas y Minúsculas. <br> <i class=\"fas fa-key text-warning me-1\"></i> <strong>Licencias:</strong> validación, activación y liberación de dispositivos contra la API de Polar.sh (hasta 3 equipos por clave). <br> <i class=\"fas fa-user-shield text-warning me-1\"></i> <strong>Privacidad & i18n:</strong> almacenamiento en <code>chrome.storage.local</code>, sin rastreo, interfaz EN / ES. <br> <i class=\"fas fa-tools text-warning me-1\"></i> <strong>Estado:</strong> empaquetadas y auditadas, en proceso de publicación en la Chrome Web Store.",
+    "title": "Chrome & Edge Extensions Suite - 6 extensiones local-first",
+    "description": "<strong>Ecosistema de 6 extensiones Manifest V3</strong> (Chrome y Microsoft Edge) con datos 100% locales y licencia Pro de pago único. <br><br> <i class=\"fas fa-th-large text-success me-1\"></i> <strong>Productos:</strong> SideCRM (mini-CRM en panel lateral), StepSnap (guías paso a paso con capturas), TabulaSnap (tablas web a CSV / Excel / JSON), FormPilot (autorrelleno y QA de formularios), PagePulse (monitor de precios y cambios) y Mayúsculas y Minúsculas. <br> <i class=\"fas fa-key text-success me-1\"></i> <strong>Licencias:</strong> validación, activación y liberación de dispositivos contra la API de Polar.sh (hasta 3 equipos por clave). <br> <i class=\"fas fa-user-shield text-success me-1\"></i> <strong>Privacidad & i18n:</strong> almacenamiento en <code>chrome.storage.local</code>, sin rastreo, interfaz EN / ES. <br> <i class=\"fas fa-rocket text-success me-1\"></i> <strong>Producción:</strong> 6/6 publicadas en vivo en Microsoft Edge Add-ons y disponibles en la landing de CursorMesh.",
     "image_url": "img/proj-chrome-extensions.webp",
-    "tags": "JavaScript, Chrome MV3, Polar.sh, i18n",
+    "tags": "JavaScript, Chrome MV3, Edge Add-ons, Polar.sh, i18n",
     "link_url": "https://cursormesh.app/extensions/",
     "link_text": "VER EXTENSIONES",
-    "status": "WIP",
+    "status": "ACTIVE",
     "order_num": 6
   },
   {
