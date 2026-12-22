@@ -1553,3 +1553,109 @@ small {
 .trayectoria .timeline-item:last-child {
     margin-bottom: 0;
 }
+
+/* ==========================================================================
+   LEGIBILIDAD: texto largo en gris claro, verde vivo para acentos, capturas a color
+   ========================================================================== */
+:root {
+    --texto-claro: #d5e0d8;
+    --bs-success-rgb: 46, 224, 102; /* .text-success de Bootstrap era demasiado oscuro sobre negro */
+}
+body::after {
+    opacity: 0.35; /* líneas de monitor más suaves */
+}
+.perfil p,
+.tech-item small,
+#contact-trigger p,
+#contact-form-wrapper p {
+    color: var(--texto-claro) !important;
+    text-shadow: none;
+}
+.perfil p {
+    font-size: 1.15rem;
+}
+.perfil-datos {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.5rem 1.5rem;
+    margin: 1.75rem 0 0;
+    padding-top: 1.5rem;
+    border-top: 1px dashed rgba(0, 255, 65, 0.4);
+}
+.perfil-datos dt {
+    font-weight: normal;
+    color: var(--matrix-green);
+}
+.perfil-datos dd {
+    margin: 0;
+    color: var(--texto-claro);
+}
+.tech-icon {
+    color: #2ee066 !important;
+}
+.pill-label {
+    opacity: 1;
+}
+.pill-label.text-primary {
+    color: #5cc8ff !important;
+}
+.pill-label.text-danger {
+    color: #ff8a65 !important;
+}
+
+/* Proyectos: sin lluvia detrás del texto y con las capturas a color */
+.accordion-card::before {
+    background: linear-gradient(180deg, rgba(0, 10, 0, 0.93) 0%, rgba(0, 5, 0, 0.96) 100%);
+}
+.accordion-card .hud-scanline {
+    display: none;
+}
+.compact-img-wrapper img,
+.compact-mobile-img-wrapper img,
+.hud-img-wrapper img,
+.accordion-card:hover .compact-img-wrapper img,
+.accordion-card.active:hover .hud-img-wrapper img {
+    filter: none;
+    object-position: top;
+}
+.accordion-card .project-desc-scroll,
+.accordion-card .project-desc-scroll * {
+    font-size: 0.95rem;
+}
+.accordion-card .project-desc-scroll {
+    color: var(--texto-claro) !important;
+}
+.accordion-card .project-desc-scroll strong {
+    color: #fff;
+}
+@media (max-width: 576px) {
+    .perfil-datos {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .perfil-datos dd {
+        margin-bottom: 0.75rem;
+    }
+}
+.accordion-card.active::after {
+    display: none; /* el láser cruzaba por encima del texto */
+}
+.social-icon-large i {
+    color: #2ee066;
+}
+@media (max-width: 768px) {
+    /* La altura fija dejaba la descripción del proyecto fuera de la vista */
+    .accordion-card.active,
+    .accordion-card.active .card-expanded-content {
+        height: auto;
+    }
+    .accordion-card.active .expanded-body > div {
+        height: auto !important;
+    }
+    .accordion-card.active .project-desc-scroll {
+        max-height: none;
+    }
+}
+.project-desc-scroll code {
+    color: #7dffa8;
+}

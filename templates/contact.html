@@ -5,13 +5,13 @@
 
             <div id="contact-trigger" class="py-5" style="cursor: pointer;">
                 <h2 class="display-5 fw-bold mb-3 matrix-text-glow">
-                    <i class="fas fa-network-wired me-3"></i>¿QUIERES UN PORTFOLIO COMO ESTE?
+                    <i class="fas fa-network-wired me-3"></i>¿Hablamos?
                 </h2>
                 <p class="fs-4 text-success mb-4">
-                    No seas un usuario más. Conecta con el administrador.
+                    Si buscas un administrador de sistemas con perfil DevOps y de seguridad, escríbeme.
                 </p>
                 <button class="btn btn-matrix btn-lg px-5 py-3">
-                    <i class="fas fa-terminal me-2"></i> > ./init_contact_protocol.sh
+                    <i class="fas fa-terminal me-2"></i> Enviar un mensaje
                 </button>
             </div>
 
@@ -29,8 +29,7 @@
                     <div class="col-lg-6 text-center text-lg-start">
                         <h2 class="display-4 fw-bold lh-1 mb-3">CONEXIÓN ESTABLECIDA</h2>
                         <p class="fs-4">
-                            El canal es seguro. Envíame tu propuesta o duda y te responderé antes de que Matrix se
-                            reinicie.
+                            Cuéntame qué puesto o proyecto tienes entre manos y te responderé por correo.
                         </p>
                     </div>
 
@@ -39,21 +38,21 @@
                             action="{{url_for('send_mail')}}">
                             <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
                             <div class="mb-3 text-start">
-                                <label for="name" class="form-label">> Nombre_usuario:</label>
+                                <label for="name" class="form-label">Nombre</label>
                                 <input type="text" class="form-control" id="name" name="name" required maxlength="100" placeholder="_">
                             </div>
                             <div class="mb-3 text-start">
-                                <label for="email" class="form-label">> Correo_destino:</label>
+                                <label for="email" class="form-label">Tu correo</label>
                                 <input type="email" class="form-control" id="email" name="email" required maxlength="254"
                                     placeholder="@">
                             </div>
                             <div class="mb-3 text-start">
-                                <label for="message" class="form-label">> Cargar_mensaje:</label>
+                                <label for="message" class="form-label">Mensaje</label>
                                 <textarea class="form-control" id="message" name="message" rows="5" required maxlength="5000"
                                     placeholder="Escribe aquí..."></textarea>
                             </div>
 
-                            <button type="submit" class="btn btn-primary w-100">ENVIAR DATOS ENCRIPTADOS</button>
+                            <button type="submit" class="btn btn-primary w-100">Enviar mensaje</button>
                         </form>
                     </div>
                 </div>

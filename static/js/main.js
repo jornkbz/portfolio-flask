@@ -174,10 +174,10 @@ document.addEventListener('DOMContentLoaded', () => {
             if (loader) loader.classList.remove('d-none');
 
             const lines = [
-                { id: 'log-line-1', text: '> Resolving host: jose-cabezas.server...', delay: 500 },
-                { id: 'log-line-2', text: '> Handshaking with SSL certificate...', delay: 1500 },
-                { id: 'log-line-3', text: '> Encrypting transmission channel [2048-bit]...', delay: 2500 },
-                { id: 'log-line-4', text: '> ACCESS GRANTED. LOAD FORM.', delay: 3500 }
+                { id: 'log-line-1', text: '> Resolving host: jose-cabezas.server...', delay: 100 },
+                { id: 'log-line-2', text: '> Handshaking with SSL certificate...', delay: 400 },
+                { id: 'log-line-3', text: '> Encrypting transmission channel [2048-bit]...', delay: 700 },
+                { id: 'log-line-4', text: '> ACCESS GRANTED. LOAD FORM.', delay: 1000 }
             ];
 
             lines.forEach(line => {
@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (loader) loader.classList.add('d-none');
                 const formWrapper = document.getElementById('contact-form-wrapper');
                 if (formWrapper) formWrapper.classList.remove('d-none');
-            }, 4500);
+            }, 1500);
         });
     }
 
