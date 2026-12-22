@@ -30,7 +30,9 @@ jobs:
       - name: pip-audit
         run: |
           python -m pip install --upgrade pip pip-audit
-          pip-audit -r requirements.txt --strict
+          # Excepción temporal: CVE-2026-137940 (Pillow <= 13.0.0, división en ImageMath) no tiene versión corregida.
+          # La app no usa ImageMath. Quitar --ignore-vuln al subir Pillow a la versión con el parche.
+          pip-audit -r requirements.txt --strict --ignore-vuln CVE-2026-137940
 
   build-and-deploy:
     needs: audit
