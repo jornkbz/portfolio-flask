@@ -203,7 +203,7 @@ def site_url():
 
 @app.context_processor
 def inject_site_url():
-    return {'site_url': site_url() if request else ''}
+    return {'site_url': site_url() if request else '', 'current_year': datetime.now().year}
 
 
 # --- CABECERAS DE SEGURIDAD + CSP con nonce ---

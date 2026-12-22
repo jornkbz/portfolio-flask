@@ -11,7 +11,7 @@
     {% block seo %}{% endblock %}
     <link rel="stylesheet" href="{{ url_for('static', filename = 'css/bootstrap.min.css')}}">
     <link rel="stylesheet" href="{{ url_for('static', filename = 'css/all.min.css')}}">
-    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/styles.css') }}?v=1.0.7">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/styles.css') }}?v=1.0.8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
@@ -27,7 +27,7 @@
 
     <div id="ai-widget-container-v3">
 
-        <div id="ai-window-v3" class="terminal-window">
+        <div id="ai-window-v3" class="terminal-window d-none">
             <div class="d-flex justify-content-between align-items-center p-2 header-bar"
                 style="background: rgba(0, 40, 0, 0.9); border-bottom: 1px solid #00FF41;">
                 <span class="text-success small fw-bold" style="font-family: 'Share Tech Mono';">
@@ -58,7 +58,7 @@
             </div>
         </div>
 
-        <button id="ai-trigger-v3" class="btn-glitch-active">
+        <button id="ai-trigger-v3" class="btn-glitch-active" aria-label="Abrir el asistente de IA">
             <i class="fas fa-brain"></i>
             <span class="ms-2 d-none d-md-inline">AI_ASSISTANT</span>
         </button>

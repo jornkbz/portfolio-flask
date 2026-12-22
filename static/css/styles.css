@@ -1542,3 +1542,14 @@ small {
     0%, 100% { opacity: 1; text-shadow: 0 0 5px rgba(0, 255, 65, 0.8); }
     50% { opacity: 0.4; text-shadow: 0 0 2px rgba(0, 255, 65, 0.2); }
 }
+
+/* --- TRAYECTORIA (experiencia y formación visibles, texto claro para leer bien) --- */
+.trayectoria {
+    scroll-margin-top: 90px;
+}
+.trayectoria .timeline-desc li {
+    color: #d5e0d8 !important;
+}
+.trayectoria .timeline-item:last-child {
+    margin-bottom: 0;
+}
